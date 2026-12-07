@@ -1,0 +1,14 @@
+{
+  "name": "ccfa-research-kit",
+  "displayName": "CCF-A Research Kit",
+  "version": "0.1.0",
+  "description": "High-leverage AI research workflow kit: read-only debugging guardrails, dichotomous diagnostic probes, isolated topic scaffolding, and zero-intrusion experiment status dashboards.",
+  "logo": "assets/logo.svg",
+  "author": "KimRasak",
+  "repository": "https://github.com/KimRasak/ccfa-research-kit",
+  "suggestedPrompts": [
+    "Use probe-diagnosis to compare two evaluation JSON files, spot metric tears, and scaffold a 30-sample diagnostic probe",
+    "Use topic-scaffold to initialize a physically isolated research topic directory with sharded task memory",
+    "Use exp-board to build a zero-intrusion HTML experiment and task status dashboard"
+  ]
+}
